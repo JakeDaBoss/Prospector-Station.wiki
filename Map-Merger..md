@@ -26,3 +26,4 @@ We are now going to navigate to where you Map Merger tools are. I'm assuming you
 8. After this you may test and commit your map changes.
 
 ***
+Need More Info? /TG/ Wiki has a nice post on map merger, Its about the same as this though :/ 
